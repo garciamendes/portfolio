@@ -51,6 +51,13 @@
       }
     }
   },
+  "projects": {
+    "title": "Projetos",
+    "visit": "Visitar projeto",
+    "icon_foundry": {
+      "description": "Ferramenta web que recebe uma logo e gera na hora o pacote completo de ícones para App Store e Google Play — com edição de enquadramento, zoom e rotação, prévia em tamanho real e exportação pronta para Xcode e Android Studio."
+    }
+  },
   "about_me": {
     "title": "Sobre mim",
     "description": {
