@@ -5,7 +5,7 @@ export const PROJECTS: IProject[] = [
   {
     key: 'icon_foundry',
     name: 'Fundição de Ícones',
-    link: 'https://garciamendes.github.io/resizeicons/',
+    link: 'https://garciamendes.github.io/resizeicon/',
     icon: SquaresFour,
   },
 ]
