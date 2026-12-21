@@ -56,6 +56,9 @@
     "visit": "Visitar projeto",
     "icon_foundry": {
       "description": "Ferramenta web que recebe uma logo e gera na hora o pacote completo de ícones para App Store e Google Play — com edição de enquadramento, zoom e rotação, prévia em tamanho real e exportação pronta para Xcode e Android Studio."
+    },
+    "splashfx": {
+      "description": "Ferramenta web que transforma o logo do app em uma splash screen animada para Expo. Analisa a imagem, sugere as 5 animações que mais combinam em quatro estilos (partículas, água, futurista e fogo) e exporta o componente pronto em React Native Skia."
     }
   },
   "about_me": {
